@@ -1,16 +1,116 @@
-# React + Vite
+# Hello React (Sandbox)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository is a **learning sandbox** for getting up to speed with modern React development using **Vite**, **ESLint**, **Prettier**, and **GitHub**.
 
-Currently, two official plugins are available:
+It is intentionally minimal and focused on fundamentals rather than production complexity.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Purpose
 
-## React Compiler
+This project is used to:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Learn how React works at a conceptual level
+* Understand JSX, components, and state
+* Observe how React runs in the browser
+* Practice a modern frontend development workflow
+* Integrate Git and GitHub incrementally
 
-## Expanding the ESLint configuration
+This is **not** a production app.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+* **React** – UI library
+* **Vite** – Development server and build tool
+* **Node.js** – Tooling runtime (not application logic)
+* **ESLint** – Code linting
+* **Prettier** – Code formatting
+* **Git + GitHub** – Version control
+
+## Project Structure (high level)
+
+* `index.html`
+  Single HTML entry point. React mounts into `<div id="root">`.
+
+* `src/`
+  Application code.
+
+  * `main.jsx` – React bootstrap
+  * `App.jsx` – Main component
+  * `assets/` – Images and static assets
+
+* `eslint.config.js`
+  Project-specific linting rules.
+
+* `vite.config.js`
+  Vite configuration.
+
+* `node_modules/`
+  Installed dependencies (not committed).
+
+## Development Workflow
+
+### Start the dev server
+
+```bash
+npm run dev
+```
+
+* App runs at: `http://localhost:5173`
+* Changes update instantly via hot module reload (HMR)
+
+### Stop the server
+
+Press **Ctrl + C** in the terminal.
+
+## React Concepts Covered So Far
+
+* Functional components
+* JSX syntax
+* State with `useState`
+* Event handling (`onClick`)
+* Conditional rendering
+* How React controls the UI inside a single HTML page
+* How JSX is compiled to standard JavaScript
+
+## Linting and Formatting
+
+* **Prettier** formats code on save
+* **ESLint** checks for common JavaScript and React issues
+* ESLint rules have been adjusted for modern React (no `React` import required for JSX)
+
+Run lint manually:
+
+```bash
+npm run lint
+```
+
+## Version Control
+
+This project uses Git and GitHub.
+
+Typical workflow:
+
+```bash
+git status
+git add .
+git commit -m "Describe change"
+git push
+```
+
+Commits are made at meaningful learning milestones.
+
+## Scope (What This Is Not Yet)
+
+This project does **not** yet include:
+
+* Routing
+* Backend APIs
+* Databases
+* Authentication
+* Deployment
+
+Those will be introduced later, deliberately and incrementally.
+
+## Notes
+
+This repository prioritizes **clarity and learning** over optimization or completeness.
+Code may be refactored or replaced as understanding deepens.
